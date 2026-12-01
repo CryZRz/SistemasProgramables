@@ -45,7 +45,7 @@ problemas reales de **inclusión social y computación cognitiva**, integrando:
 | 05 | **MichiGate AI** | Puerta inteligente con collar | Hernández Nava Angel · Herrera Hermosillo Uriel | [📁](semestres/ago-dic-2026/equipo-05-michigate-ai) | Se requiere hacer PR |
 | 06 | **MOTO SOS** | Casco de rescate inmediato | Fernández Guerrero Cristobal · García Silva Emmanuel · Martínez Coronado Alan | [📁](semestres/ago-dic-2026/equipo-06-motoSOS) | Entregado, faltan ajustes mínimos para calificar |
 | 07 | **OMNISERVE** | Estación de bebidas | Anguiano Contreras Joshua · Méndez Martínez Diego | [📁](semestres/ago-dic-2026/equipo-07-omniserve) | Entregado |
-| 08 | **PETCARE** | Estación alimento e hidratación mascotas | Flores Valencia Isaac · Padilla De La Cruz Brandon · Padilla López Lidia | [📁](semestres/ago-dic-2026/equipo-08-petcare) | Entregado |
+| 08 | **PETCARE** | Estación alimento e hidratación mascotas | Flores Valencia Isaac · Padilla De La Cruz Brandon · Padilla López Lidia | [📁](semestres/ago-dic-2026/equipo-08-petcare) | CALIFICADO |
 | 09 | **SafeDrop** | Buzón inteligente | Medina Rivas Alan · Ojeda Cabrera Victor Hugo | [📁](semestres/ago-dic-2026/equipo-09-safedrop) | Entregado |
 | 10 | **SmartClass** | Asistencia con biométricos | Carrillo Gómez Aldo · Torres Uribe Juan Daniel | [📁](semestres/ago-dic-2026/equipo-10-smartclass) |Entregado |
 | 11 | **Nautilus** | Detección y extracción de aceite | Campos Govea Johan · González Valderrama Carla · Morales Vega Diego · Torres Juárez Fabián | [📁](semestres/ago-dic-2026/equipo-11-por-definir-h7) | Se requiere hacer PR y actualizar el titulo |
