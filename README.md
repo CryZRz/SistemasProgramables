@@ -43,7 +43,7 @@ problemas reales de **inclusión social y computación cognitiva**, integrando:
 | 03 | **AuraGuard** | Protección acceso ventana | García Hernández Victor · González Paulin Andre | [📁](semestres/ago-dic-2026/equipo-03-auraguard) | Se requiere hacer PR |
 | 04 | **MasaViva** | Incubadora masa madre | Troncoso Ponce Christopher · Vázquez Ortega Juan Pablo | [📁](semestres/ago-dic-2026/equipo-04-masaviva) | Entregado |
 | 05 | **MichiGate AI** | Puerta inteligente con collar | Hernández Nava Angel · Herrera Hermosillo Uriel | [📁](semestres/ago-dic-2026/equipo-05-michigate-ai) | Se requiere hacer PR |
-| 06 | **MOTO SOS** | Casco de rescate inmediato | Fernández Guerrero Cristobal · García Silva Emmanuel · Martínez Coronado Alan | [📁](semestres/ago-dic-2026/equipo-06-motoSOS) | Entregado, faltan ajustes mínimos para calificar |
+| 06 | **MOTO SOS** | Casco de rescate inmediato | Fernández Guerrero Cristobal · García Silva Emmanuel · Martínez Coronado Alan | [📁](semestres/ago-dic-2026/equipo-06-motoSOS) | CALIFICADO |
 | 07 | **OMNISERVE** | Estación de bebidas | Anguiano Contreras Joshua · Méndez Martínez Diego | [📁](semestres/ago-dic-2026/equipo-07-omniserve) | Entregado |
 | 08 | **PETCARE** | Estación alimento e hidratación mascotas | Flores Valencia Isaac · Padilla De La Cruz Brandon · Padilla López Lidia | [📁](semestres/ago-dic-2026/equipo-08-petcare) | CALIFICADO |
 | 09 | **SafeDrop** | Buzón inteligente | Medina Rivas Alan · Ojeda Cabrera Victor Hugo | [📁](semestres/ago-dic-2026/equipo-09-safedrop) | Entregado |
@@ -60,7 +60,7 @@ problemas reales de **inclusión social y computación cognitiva**, integrando:
 | 15 | **ElfFactory** | Villa navideña | Espinoza Ramírez Luis · Ramírez Bravo Fátima · Rodríguez Pérez Eduardo | [📁](semestres/ago-dic-2026/equipo-15-elffactory) | Se requiere hacer PR y muestra de avances |
 | 16 | **MARC5** | Manipulador 5 ejes | Hernández Hernández José Manuel · Sepúlveda Becerra Frida · Silva Sánchez Enrique | [📁](semestres/ago-dic-2026/equipo-16-marc5) | Entregado |
 | 17 | **PIE DIAFOOT** | Detección de pie diabético | Ángeles Pérez Danna · López Estrada Andrea · Moreno Gómez Geovanni | [📁](semestres/ago-dic-2026/equipo-17-piediadiafoot) | CALIFICADO |
-| 18 | **SIPME** | Préstamo material electrónico | Ramírez Ramos Christian · Salcedo Olivares Fernando · Sánchez Arista Diego | [📁](semestres/ago-dic-2026/equipo-18-sipme) | Entregado |
+| 18 | **SIPME** | Préstamo material electrónico | Ramírez Ramos Christian · Salcedo Olivares Fernando · Sánchez Arista Diego | [📁](semestres/ago-dic-2026/equipo-18-sipme) | CALIFICADO |
 | 19 | **SmartLocker** | Casillero caja fuerte acceso biométrico | Martínez Bárcenas Carlos · Mora Vázquez Christian · Muñoz Vázquez César | [📁](semestres/ago-dic-2026/equipo-19-smartlocker) | — |
 | 20 | **BlindSpot** | Para vehiculos | Martínez Caudillo Diego · Salazar García Angel | [📁](semestres/ago-dic-2026/equipo-20-por-definir-h10) | — |
 
@@ -84,9 +84,9 @@ problemas reales de **inclusión social y computación cognitiva**, integrando:
 
 *Se actualiza al cierre de cada semestre.*
 
-| Semestre | Proyecto | Equipo | Distinción |
-|----------|---------|--------|------------|
-| _(primer semestre en curso)_ | | | |
+| Proyecto | Integrantes | Video |
+|---|---|---|
+| **MOTO SOS** — Casco de rescate inmediato | Alan Mauricio Martínez Coronado · Emmanuel Alejandro García Silva · Cristobal Guerrero Fernandez | [▶️ Ver video](https://www.youtube.com/watch?v=hwcKtMKxxhQ) |
 
 ---
 
